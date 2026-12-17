@@ -1,5 +1,5 @@
 {
-  "version": "0.16.0",
-  "notes": "חדש: עדכונים אוטומטיים. מעכשיו התוכנה בודקת לבד אם יצאה גרסה חדשה ומעדכנת את עצמה בלחיצה.",
-  "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/gadgets-updates/main/files/GadgetsPlatform-v0.16.0-win-x64.zip"
+  "version": "0.16.1",
+  "notes": "גרסת בדיקה למנגנון העדכון. אין בה שינויים בתוכנה.",
+  "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/gadgets-updates/main/files/GadgetsPlatform-v0.16.1-win-x64.zip"
 }
