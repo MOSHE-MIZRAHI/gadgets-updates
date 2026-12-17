@@ -1,5 +1,5 @@
 {
-  "version": "0.16.2",
-  "notes": "כל חלונות ההודעה מיושרים עכשיו לימין, ויש כמה תיקונים קטנים במנגנון העדכון.",
-  "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/gadgets-updates/main/files/GadgetsPlatform-v0.16.2-win-x64.zip"
+  "version": "0.16.3",
+  "notes": "חלון עדכון חדש עם פס התקדמות ומהירות הורדה, ותיקונים קטנים ליציבות.",
+  "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/gadgets-updates/main/files/GadgetsPlatform-v0.16.3-win-x64.zip"
 }
