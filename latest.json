@@ -1,5 +1,5 @@
 {
-  "version": "0.16.7",
-  "notes": "גרסת בדיקה. אין בה שינויים בתוכנה.",
-  "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/gadgets-updates/main/files/GadgetsPlatform-v0.16.7-win-x64.zip"
+  "version": "0.17.0",
+  "notes": "גלילה חלקה בהגדרות הבועה. בבועה משולבת: שורת חיפוש ובחירת הסדר של הגאדג׳טים. איקס קטן לניקוי בכל שורות החיפוש.",
+  "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/gadgets-updates/main/files/GadgetsPlatform-v0.17.0-win-x64.zip"
 }
