@@ -1,5 +1,5 @@
 {
-  "version": "0.17.1",
-  "notes": "סידור הבועה המשולבת בגרירה, עם סימון של המקום שבו השורה תנחת. כל המתגים צמודים עכשיו מימין לטקסט.",
-  "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/gadgets-updates/main/files/GadgetsPlatform-v0.17.1-win-x64.zip"
+  "version": "0.17.2",
+  "notes": "עיצוב נקי לסדר בבועה המשולבת: כרטיסים עם מספר, והחצים מופיעים רק כשהעכבר על השורה.",
+  "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/gadgets-updates/main/files/GadgetsPlatform-v0.17.2-win-x64.zip"
 }
